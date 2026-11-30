@@ -139,9 +139,9 @@ function Home() {
                         className="mt-4 px-6 py-2 transition duration-300"
                     >
                         <img
-                        src="/mini_logo.png"
+                       src="/HeaderLogo.svg"
                         alt="logo"
-                        className="h-auto animate-bounce"
+                       className="h-[44px] w-auto animate-bounce"
                         />
                     </button>
                 </div>
@@ -157,7 +157,7 @@ function Home() {
                     aria-label="Loading"
                 >
                     <img
-                        src="/mini_logo.png"
+                       src="/HeaderLogo.svg"
                         alt="Loading Realm Fitness"
                         className="h-24 w-auto animate-pulse"
                     />
