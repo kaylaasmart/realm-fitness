@@ -157,7 +157,7 @@ function Home() {
                     aria-label="Loading"
                 >
                     <img
-                       src="/Header%20Logo.svg"
+                       src="/HeaderLogo.svg"
                         alt="Loading Realm Fitness"
                         className="h-24 w-auto animate-pulse"
                     />
