@@ -11,7 +11,7 @@ function Layout({ children }) {
                 <div className="container mx-auto flex items-center justify-between px-4">
                     {/* Logo as Home Button */}
                     <Link to="/" className="flex items-center px-4">
-                       <img src="/Header%20Logo.svg" alt="Realm Fitness Logo" className="h-15 w-auto" />
+                      <img src="/HeaderLogo.svg" alt="Realm Fitness Logo" className="h-15 w-auto" />
                     </Link>
                     <nav className="hidden lg:flex flex-1  justify-end space-x-4 text-white text-lg font-semibold">
                         <Link to="/about" className="cursor-pointer hover:text-[#C6962C] p-2">About Us</Link>
